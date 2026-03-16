@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1" />
+  <title>Şekilleri Eşleştir - Oyun</title>
+  <link rel="stylesheet" href="game.css" />
+</head>
+<body>
+
+  <div class="app">
+    <div id="viewport" class="viewport">
+
+      <div class="hud">
+        <div class="hud-item left">
+          <div class="hud-label">SÜRE</div>
+          <div id="timeValue" class="hud-value">30</div>
+        </div>
+
+        <div class="hud-item right">
+          <div class="hud-label">SKOR</div>
+          <div id="scoreValue" class="hud-value">0</div>
+        </div>
+      </div>
+
+      <div id="board" class="board" aria-label="Oyun Alanı"></div>
+
+      <div id="overlay" class="overlay hidden">
+        <div class="overlay-card">
+          <div class="overlay-title">Süre Bitti</div>
+          <div class="overlay-sub">Skor: <span id="finalScore">0</span></div>
+          <button id="btnRestart" class="overlay-btn" type="button">Tekrar Oyna</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
